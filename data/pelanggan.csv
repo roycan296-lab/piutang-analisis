@@ -1,0 +1,70 @@
+Cust_Num,jumlah_faktur,pct_terlambat_ketat,median_selisih,provinsi,metode_dominan
+5039221090,9473,42.2,0.0,DKI Jakarta,Direct Debits 2
+5039221094,9099,49.2,0.0,Jawa Barat,Direct Debits 2
+5039221092,7318,50.5,1.0,Jawa Timur,Direct Debits 1
+5039221093,5978,76.3,3.0,Banten,Direct Debits 2
+5039221095,3679,42.9,0.0,Sumatera Utara,Direct Debits 2
+5039221089,2636,41.8,-1.0,Sulawesi Selatan,Direct Debits 2
+5039221099,346,13.3,-27.0,Kalimantan Timur,Regulatory 2
+5039221070,341,50.4,1.0,Sumatera Selatan,Direct Debits 1
+5039221088,268,59.7,1.0,Kalimantan Selatan,Direct Debits 2
+5039221083,253,10.7,-31.0,Bali,Regulatory
+5039221074,203,42.9,-1.0,Jawa Timur,Direct Debits 2
+5039221115,155,51.0,1.0,DI Yogyakarta,Direct Debits 2
+5039221109,139,38.8,0.0,DI Yogyakarta,Direct Debits 2
+5039221097,135,71.1,4.0,Jawa Tengah,Third Part Payments
+5039221128,127,11.0,-31.0,Lampung,Regulatory
+5039221116,126,51.6,1.0,DI Yogyakarta,Direct Debits 1
+5039221076,121,94.2,12.0,Jawa Tengah,No Payment Method
+5039221112,120,38.3,-1.0,DI Yogyakarta,Direct Debits 2
+5039221080,114,80.7,5.0,Jawa Tengah,No Payment Method
+5039221084,109,83.5,5.0,Jawa Tengah,No Payment Method
+5039221122,108,36.1,-1.0,Sumatera Barat,Direct Debits 2
+5039221091,105,99.0,7.0,Jawa Tengah,No Payment Method
+5039221103,103,46.6,0.0,Riau,Direct Debits 1
+5039221126,101,14.9,-31.0,Bali,Regulatory
+5039221117,101,11.9,-31.0,Jambi,Regulatory
+5039221130,99,15.2,-31.0,Aceh,Regulatory
+5039221072,98,48.0,0.0,Kepulauan Riau,Direct Debits 1
+5039221107,91,39.6,-1.0,Lampung,Direct Debits 2
+5039221121,85,20.0,-25.0,Lampung,Regulatory 2
+5039221082,83,28.9,-27.0,Jawa Tengah,No Payment Method
+5039221087,74,75.7,4.0,Jawa Tengah,No Payment Method
+5039221079,73,78.1,5.0,Jawa Tengah,No Payment Method
+5039221124,73,43.8,0.0,Nusa Tenggara Barat,Direct Debits 2
+5039221075,72,31.9,-27.0,Jawa Tengah,No Payment Method
+5039221111,71,36.6,-1.0,Bali,Direct Debits 2
+5039221102,67,41.8,0.0,Kalimantan Barat,Direct Debits 1
+5039221106,66,33.3,-27.0,Jawa Tengah,No Payment Method
+5039221105,57,35.1,0.0,Jawa Tengah,Direct Debits 2
+5039221129,56,32.1,-1.0,Bengkulu,Direct Debits 2
+5039221100,56,69.6,4.0,Sulawesi Utara,No Payment Method
+5039221085,52,84.6,4.0,Jawa Tengah,No Payment Method
+5039221134,52,5.8,-36.0,Jawa Tengah,Regulatory
+5039221086,52,84.6,4.0,Jawa Tengah,No Payment Method
+5039221101,50,82.0,4.0,Jawa Tengah,No Payment Method
+5039221081,49,75.5,4.0,Jawa Tengah,No Payment Method
+5039221131,48,6.2,-36.0,Sumatera Utara,Regulatory
+5039221127,46,47.8,0.0,Kalimantan Tengah,Direct Debits 2
+5039221078,45,73.3,4.0,Jawa Tengah,No Payment Method
+5039221123,42,35.7,-1.0,Kepulauan Bangka Belitung,Direct Debits 2
+5039221135,41,0.0,-36.0,Sulawesi Tengah,Regulatory
+5039221073,39,56.4,3.0,Jawa Tengah,No Payment Method
+5039221120,37,0.0,-36.0,Sulawesi Tenggara,Regulatory
+5039221071,36,22.2,-8.5,Jawa Tengah,Regulatory 1
+5039221118,34,67.6,1.0,Lampung,Direct Debits 2
+5039221108,34,52.9,3.0,Jawa Tengah,No Payment Method
+5039221110,27,48.1,0.0,Nusa Tenggara Timur,Direct Debits 2
+5039221113,25,68.0,5.0,Jawa Tengah,Regulatory 1
+5039221119,23,78.3,2.0,Nusa Tenggara Timur,No Payment Method
+5039221096,22,100.0,17.5,Jawa Tengah,No Payment Method
+5039221069,20,90.0,12.0,Jawa Tengah,No Payment Method
+5039221133,19,52.6,2.0,Jawa Tengah,No Payment Method
+5039221104,9,88.9,7.0,Jawa Tengah,Third Part Payments
+5039221077,6,33.3,-1.0,Jawa Tengah,No Payment Method
+5039221114,6,83.3,7.5,Jawa Tengah,Regulatory 1
+5039221098,4,100.0,10.5,Jawa Tengah,No Payment Method
+5039221136,3,100.0,3.0,Papua,No Payment Method
+5039221125,2,100.0,24.0,Jawa Tengah,No Payment Method
+5039221137,2,100.0,785.0,Jawa Tengah,No Payment Method
+5039221132,1,0.0,-3.0,Gorontalo,No Payment Method
